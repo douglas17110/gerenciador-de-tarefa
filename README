@@ -1,0 +1,48 @@
+# Gerenciador de Tarefas
+
+Aplicação simples para gerenciamento de tarefas, desenvolvida em **HTML, CSS e JavaScript**.  
+Projeto criado para aplicar boas práticas de **qualidade de software (ISO/IEC 25010)** e controle de versão com **Git e GitHub**.
+
+---
+
+## Funcionalidades
+
+- Adicionar novas tarefas com título, descrição e prazo
+- Listar todas as tarefas
+- Marcar tarefas como concluídas
+- Editar tarefas existentes
+- Excluir tarefas
+- Filtrar entre **Todas**, **Pendentes** e **Concluídas**
+- Salvar dados no **LocalStorage** (persistência no navegador)
+
+---
+
+## Tecnologias Utilizadas
+
+- **HTML5**
+- **CSS3**
+- **JavaScript (ES6)**
+- **Git & GitHub** (controle de versão)
+
+---
+
+## Estrutura do Projeto
+
+---
+
+## Qualidade de Software – ISO/IEC 25010
+
+Foram aplicadas algumas características da norma:
+
+- **Funcionalidade**: CRUD completo de tarefas.
+- **Confiabilidade**: Armazenamento no LocalStorage (não perde dados ao atualizar).
+- **Usabilidade**: Interface simples, botões acessíveis e filtros de visualização.
+
+---
+
+## Como Executar
+
+1. Baixe o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/taskflow.git
+   ```

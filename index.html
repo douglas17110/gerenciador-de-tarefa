@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>📝 TaskFlow</h1>
+    
+    <div class="task-form">
+      <input type="text" id="task-title" placeholder="Título da tarefa">
+      <input type="text" id="task-desc" placeholder="Descrição">
+      <input type="date" id="task-date">
+      <button onclick="addTask()">Adicionar</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">Todas</button>
+      <button onclick="filterTasks('pending')">Pendentes</button>
+      <button onclick="filterTasks('done')">Concluídas</button>
+    </div>
+    
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
