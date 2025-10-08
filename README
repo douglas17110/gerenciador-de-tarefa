@@ -26,7 +26,43 @@ Projeto criado para aplicar boas práticas de **qualidade de software (ISO/IEC 2
 
 ---
 
-## Estrutura do Projeto
+## 🧾 Histórico de Versões (Changelog)
+
+### v1.1.3 — (06/10/2025)
+- Melhoria na validação do título da tarefa (alerta se estiver vazio)
+- Ajuste de espaçamento e legibilidade no layout (CSS refinado)
+- Atualização de cores dos botões de ação para melhor contraste
+- Revisão geral no código JavaScript para legibilidade (uso de `const` e `let`)
+
+---
+
+### v1.1.2 — (06/10/2025)
+- Correção de bug na edição de tarefas (mantém data e descrição antigas caso campo fique vazio)
+- Adicionada confirmação antes de excluir tarefas (`confirm()` no botão de exclusão)
+- Organização dos botões de filtro com classes e estilos consistentes
+
+---
+
+### v1.1.1 — (05/10/2025)
+- Melhoria na exibição da data (“não definido” quando vazia)
+- Ajuste no layout do formulário para maior responsividade
+- Correção de padding no container principal `.app`
+
+---
+
+### v1.1.0 — (04/10/2025)
+- Adicionado filtro de exibição: **Todas**, **Pendentes** e **Concluídas**
+- Implementada persistência no **LocalStorage**
+- Estilização de tarefas concluídas com `line-through` e borda verde
+
+---
+
+### v1.0.0 — (03/10/2025)
+- Lançamento inicial do **TaskFlow**
+- Estrutura básica com **HTML, CSS e JS**
+- Funções de adicionar, editar e excluir tarefas
+- Layout simples e responsivo
+
 
 ---
 
